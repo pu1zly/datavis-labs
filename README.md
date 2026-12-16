@@ -1,6 +1,6 @@
 # datavis-labs
 Data Visualization Laboratory Activities
 
-BSCS 3214L - Data Visualization (Lab)
-Chavez, Floyd B. (24-0203-634)
-9415-AY226
+- **Course:** BSCS 3214L - Data Visualization (Lab)
+- **Name:** Chavez, Floyd B. (`24-0203-634`)
+- **Section:** `9415-AY226`
